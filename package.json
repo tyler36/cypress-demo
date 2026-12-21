@@ -7,7 +7,7 @@
     "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
     "cypress": "^16.5.1",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "stepDefinitions": [
     "cypress/support/step_definitions/**/*.{js,ts}"
